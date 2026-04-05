@@ -1,0 +1,14 @@
+.nav-controls-container {
+  position: absolute;
+  top: 110px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.control-btn {
+  width: 44px;
+  height: 44px;
+}
